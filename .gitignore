@@ -1,0 +1,7 @@
+dist
+
+node_modules
+
+output.bmp
+
+.DS_Store
